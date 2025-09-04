@@ -1,0 +1,188 @@
+body{
+    background-color: black;
+    overflow-x: hidden;
+    padding: 0%;
+    margin: 0%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    justify-content: center;
+  cursor: none;
+}
+.hidden {
+    opacity: 0;
+    scale: 0.5;
+    transition: all 1s;
+} .show {
+    opacity: 1;
+    scale: 1;
+}
+
+.cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: .1s;
+}
+
+.cursor2 {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background-color: #ff0000;
+  border-radius: 50%;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: .15s;
+}
+.navbar{
+    height: 5vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    margin-top: 1%;
+}
+
+.mainpage {
+    margin-left: 4%;
+    margin-right: 4%;
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: "inter";
+    font-weight: 700;
+}
+
+.otherpage {
+    margin-left: 4%;
+    margin-right: 4%;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: "inter";
+    font-weight: 700;
+}
+.mainpage:hover,
+.otherpage:hover {
+  color: rgb(255, 145, 0);              /* text color on hover */
+  -webkit-text-stroke: 0.2px rgb(212, 0, 255);
+  transform: scale(1.5);     /* slightly bigger */
+  transition: all 0.5s ease; /* smooth animation */
+}
+.l1{
+    justify-self: center;
+    margin-top: 5vh;
+    height: 12vh;
+    width: 90vw;
+    display: flex;
+    margin-left: 7%;
+    gap: 1.5%;
+}
+.t1{
+  color: rgba(255, 0, 0, 0);
+  -webkit-text-stroke: 3px red;
+  font-size: 95px;
+  font-weight: 700;
+}
+.t2{
+    color: rgb(255, 0, 0);
+  text-shadow: 0 0 30px rgba(255, 0, 0, 1);
+  font-size: 95px;
+  font-weight: 700;
+}
+.l2{
+    justify-self: center;
+    width: 90vw;
+    display: flex;
+    gap: 2%;
+    margin-left: 18%;
+}
+.me{
+    display: flex;
+    width: 90vw;
+    height: 60vh;
+    justify-self: center;
+    gap: 4%;
+}
+.meImg{
+    height: 60vh;
+    align-content: center;
+}
+.meText{
+    text-align: center;
+    color: white;
+    height: 60vh;
+    align-content: center;
+}
+.meText p{
+    font-size: 46px;
+}
+.bannergrip{
+    align-content: center;
+    display: flex;
+    width: 100vw;
+    height: 8vh;
+    justify-self: center;
+    background-color: #181818;
+    margin-top: 7%;
+    justify-content: center;
+    gap: 5%;
+    align-items: center;
+}
+.banner{
+    align-content: center;
+    display: flex;
+    width: 100vw;
+    height: 8vh;
+    justify-self: center;
+    justify-content: center;
+    gap: 5%;
+}
+.btext{
+    color: rgb(255, 0, 0);
+    align-self: center;
+    font-size: 30px;
+    font-weight: 700;
+  text-shadow: 0 0 30px rgba(255, 0, 0, 1);
+}
+
+.img1{
+    width: 90vw;
+    height: 90vh;
+    justify-self: center;
+    display: flex;
+    align-items: center;
+    margin-top: 20%;
+}
+.img2{
+    width: 90vw;
+    height: 90vh;
+    justify-self: center;
+    display: flex;
+    align-items: center;
+    margin-top: 20%;
+}
+.img3{
+    width: 90vw;
+    height: 90vh;
+    justify-self: center;
+    display: flex;
+    align-items: center;
+    margin-top: 20%;
+}
+
+footer{
+    color:white;
+    margin-top: 7%;
+    margin-left: 8%;
+    margin-bottom: 2%;
+}
